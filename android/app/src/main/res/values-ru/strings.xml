@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nmsg</string>
+    <string name="tagline">Личные сообщения</string>
+    <string name="register_title">Создание аккаунта</string>
+
+    <!-- Выбор языка -->
+    <string name="language_button">🌐</string>
+    <string name="language_button_description">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_english">English</string>
+
+    <!-- Экран входа -->
+    <string name="field_server">Сервер</string>
+    <string name="server_hint">HTTPS или localhost для локального сервера</string>
+    <string name="field_login">Логин</string>
+    <string name="field_password">Пароль</string>
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="switch_to_login">Уже есть аккаунт? Войти</string>
+    <string name="switch_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="auth_failed">Не удалось выполнить вход</string>
+
+    <!-- Общее -->
+    <string name="action_logout">Выйти</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_back">Назад</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_send">Отправить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_delete_chat">Удалить чат</string>
+    <string name="status_online">в сети</string>
+    <string name="status_offline">нет связи</string>
+
+    <!-- Список чатов -->
+    <string name="new_chat">Новый чат</string>
+    <string name="new_chat_prompt">Введите логин собеседника</string>
+    <string name="empty_chats_title">Пока нет переписок</string>
+    <string name="empty_chats_hint">Нажмите «Новый чат» и введите логин собеседника.</string>
+    <string name="no_messages">Нет сообщений</string>
+    <string name="you_prefix">Вы: %1$s</string>
+    <string name="unread_overflow">99+</string>
+
+    <!-- Чат -->
+    <string name="action_delete_message">Удалить сообщение</string>
+    <string name="empty_chat">Здесь пока пусто.\nНапишите первое сообщение.</string>
+    <string name="message_placeholder">Сообщение…</string>
+    <string name="secret_label">секретное</string>
+    <string name="edited_label">изменено</string>
+    <string name="editing_message_placeholder">Изменить сообщение…</string>
+    <string name="delete_message_title">Удалить сообщение?</string>
+    <string name="delete_message_confirm">Сообщение будет удалено у обоих участников.</string>
+    <string name="delete_chat_title">Удалить чат?</string>
+    <string name="delete_chat_confirm">Вся переписка с %1$s будет удалена у обоих участников.</string>
+
+    <!-- Проверка полей -->
+    <string name="error_login_format">Логин: 4–32 символа, только латиница, цифры, «_» и «-»</string>
+    <string name="error_password_blank">Пароль не должен состоять из пробелов</string>
+    <string name="error_password_min">Пароль: минимум %1$d символа</string>
+    <string name="error_password_max">Пароль: максимум %1$d символов</string>
+    <string name="error_message_empty">Пустое сообщение</string>
+    <string name="error_message_too_long">Сообщение: максимум %1$d символов</string>
+
+    <!-- Ошибки во время работы -->
+    <string name="error_open_self">Нельзя открыть чат с самим собой</string>
+    <string name="error_own_login">Это ваш собственный логин</string>
+    <string name="error_user_not_found">Пользователь «%1$s» не найден</string>
+    <string name="error_check_user">Не удалось проверить пользователя</string>
+    <string name="error_client_not_ready">Клиент не готов</string>
+    <string name="error_send_failed">Не удалось отправить: %1$s</string>
+    <string name="error_edit_failed">Не удалось изменить: %1$s</string>
+    <string name="error_delete_failed">Не удалось удалить сообщение: %1$s</string>
+    <string name="error_delete_chat_failed">Не удалось удалить чат: %1$s</string>
+    <string name="error_network">ошибка сети</string>
+</resources>

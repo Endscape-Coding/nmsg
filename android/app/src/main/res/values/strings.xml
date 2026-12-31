@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English is the default/fallback language.
+  To add a translation, copy this file to res/values-<locale>/strings.xml
+  (for example values-ua/strings.xml), translate the values and register the
+  locale in res/xml/locales_config.xml. See android/README.md.
+-->
+<resources>
+    <string name="app_name">Nmsg</string>
+    <string name="tagline">Private messages</string>
+    <string name="register_title">Create account</string>
+
+    <!-- Language picker -->
+    <string name="language_button">🌐</string>
+    <string name="language_button_description">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_english">English</string>
+
+    <!-- Auth screen -->
+    <string name="field_server">Server</string>
+    <string name="server_hint">HTTPS or localhost for a local server</string>
+    <string name="field_login">Login</string>
+    <string name="field_password">Password</string>
+    <string name="action_login">Sign in</string>
+    <string name="action_register">Sign up</string>
+    <string name="switch_to_login">Already have an account? Sign in</string>
+    <string name="switch_to_register">No account? Sign up</string>
+    <string name="auth_failed">Could not sign in</string>
+
+    <!-- Common -->
+    <string name="action_logout">Sign out</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="action_open">Open</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_send">Send</string>
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_delete_chat">Delete chat</string>
+    <string name="status_online">online</string>
+    <string name="status_offline">no connection</string>
+
+    <!-- Chat list -->
+    <string name="new_chat">New chat</string>
+    <string name="new_chat_prompt">Enter the other user\'s login</string>
+    <string name="empty_chats_title">No conversations yet</string>
+    <string name="empty_chats_hint">Tap “New chat” and enter the other user\'s login.</string>
+    <string name="no_messages">No messages</string>
+    <string name="you_prefix">You: %1$s</string>
+    <string name="unread_overflow">99+</string>
+
+    <!-- Chat screen -->
+    <string name="action_delete_message">Delete message</string>
+    <string name="empty_chat">Nothing here yet.\nSend the first message.</string>
+    <string name="message_placeholder">Message…</string>
+    <string name="secret_label">secret</string>
+    <string name="edited_label">edited</string>
+    <string name="editing_message_placeholder">Edit message…</string>
+    <string name="delete_message_title">Delete message?</string>
+    <string name="delete_message_confirm">The message will be deleted for both participants.</string>
+    <string name="delete_chat_title">Delete chat?</string>
+    <string name="delete_chat_confirm">All messages with %1$s will be deleted for both participants.</string>
+
+    <!-- Validation -->
+    <string name="error_login_format">Login: 4–32 characters, Latin letters, digits, “_” and “-”</string>
+    <string name="error_password_blank">Password cannot be only spaces</string>
+    <string name="error_password_min">Password: at least %1$d characters</string>
+    <string name="error_password_max">Password: at most %1$d characters</string>
+    <string name="error_message_empty">Empty message</string>
+    <string name="error_message_too_long">Message: at most %1$d characters</string>
+
+    <!-- Runtime errors -->
+    <string name="error_open_self">You cannot open a chat with yourself</string>
+    <string name="error_own_login">This is your own login</string>
+    <string name="error_user_not_found">User “%1$s” not found</string>
+    <string name="error_check_user">Could not check the user</string>
+    <string name="error_client_not_ready">Client is not ready</string>
+    <string name="error_send_failed">Could not send: %1$s</string>
+    <string name="error_edit_failed">Could not edit: %1$s</string>
+    <string name="error_delete_failed">Could not delete the message: %1$s</string>
+    <string name="error_delete_chat_failed">Could not delete the chat: %1$s</string>
+    <string name="error_network">network error</string>
+</resources>

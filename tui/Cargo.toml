@@ -1,0 +1,19 @@
+[package]
+name = "nmsg-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cursive = "0.21.1"
+chrono = "0.4.45"
+dirs = "6"
+n-core = { path = "../core" }
+log = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+debug = false

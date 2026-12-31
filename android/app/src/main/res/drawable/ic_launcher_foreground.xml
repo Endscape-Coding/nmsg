@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Адаптивная иконка приложения. Геометрия взята из assets/icons/JustN_fill.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Буква N (путь "n" из SVG), отцентрирована на фоне #C6D3FF -->
+    <group
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="0.7972441"
+        android:scaleY="0.7972441"
+        android:translateX="0.116013"
+        android:translateY="0.102618">
+        <path
+            android:fillColor="#000000"
+            android:pathData="m 91.542969,37.986328 a 4.368,4.368 0 0 0 -2.529297,2.185547 L 71.871094,74.328125 72.152344,42.75 63.886719,40.736328 38.361328,91.101562 a 4.368,4.368 0 0 0 1.921875,5.871094 4.368,4.368 0 0 0 5.871094,-1.921875 L 63.25,61.318359 62.96875,93.064453 71.240234,95.0625 96.822266,44.091797 a 4.368,4.368 0 0 0 -1.945313,-5.863281 4.368,4.368 0 0 0 -3.333984,-0.242188 z" />
+    </group>
+</vector>

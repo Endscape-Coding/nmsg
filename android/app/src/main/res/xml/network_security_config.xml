@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- core разрешает HTTP только для localhost; для эмулятора:
+         adb reverse tcp:8080 tcp:8080 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <!-- CRL-точки Let's Encrypt (проверка отзыва сертификатов rustls-platform-verifier):
+             LE прекращает OCSP, ревокация только через CRL по HTTP. Без этого
+             Android TrustManager не может скачать CRL и возвращает
+             "invalid peer certificate: Revoked" (rustls-platform-verifier#221). -->
+        <domain includeSubdomains="true">c.lencr.org</domain>
+    </domain-config>
+</network-security-config>

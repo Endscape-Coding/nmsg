@@ -1,0 +1,43 @@
+[package]
+name = "nmsg-server"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "nmsg_server"
+path = "src/lib.rs"
+
+[dependencies]
+axum = "0.8.9"
+sqlx = { version = "0.9.1", features = [
+    "runtime-tokio",
+    "tls-rustls",
+    "postgres",
+    "macros",
+    "migrate",
+    "chrono",
+    "uuid",
+] }
+
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+argon2 = { version = "0.6.0", features = ["rand_core"] }
+dotenvy = "0.15.7"
+jsonwebtoken = { version = "12.0.0", features = ["rust_crypto"] }
+thiserror = "2.0.21"
+rand = "0.10.4"
+chrono = { version = "0.4.45", features = ["serde"] }
+sha2 = "0.11.3"
+hex = "0.4.3"
+uuid = { version = "1.29.3", features = ["v4", "serde"]}
+rand_core = "0.10.1"
+log = "0.4"
+log4rs = "1.4.0"
+serde_yaml = "0.9.34"
+rust-embed = { version = "8.11.0", features = ["include-exclude"] }
+zeroize = { version = "1.9.2", features = ["derive"] }
+
+[dev-dependencies]
+reqwest = { version = "0.13.5", features = ["json", "query"] }
+

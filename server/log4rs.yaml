@@ -1,0 +1,51 @@
+refresh_rate: 30 seconds
+
+appenders:
+  stdout:
+    kind: console
+    encoder:
+      pattern: "{d(%Y-%m-%d %H:%M:%S)} {h({l})} - {m}{n}"
+
+  app_log:
+    kind: rolling_file
+    path: "logs/nmsg.log"
+    append: true
+    encoder:
+      pattern: "{d(%Y-%m-%d %H:%M:%S)} {l} - {m}{n}"
+    policy:
+      kind: compound
+      trigger:
+        kind: size
+        limit: 10 mb
+      roller:
+        kind: fixed_window
+        pattern: "logs/nmsg.{}.log"
+        count: 5
+        base: 1
+
+  error_log:
+    kind: rolling_file
+    path: "logs/error.log"
+    append: true
+    encoder:
+      pattern: "{d(%Y-%m-%d %H:%M:%S)} {l} - {m}{n}"
+    policy:
+      kind: compound
+      trigger:
+        kind: size
+        limit: 10 mb
+      roller:
+        kind: fixed_window
+        pattern: "logs/error.{}.log"
+        count: 3
+        base: 1
+    filters:
+      - kind: threshold
+        level: error
+
+root:
+  level: info
+  appenders:
+    - stdout
+    - app_log
+    - error_log
