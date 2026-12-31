@@ -1,0 +1,3 @@
+2026-12-31 23:19:51 ERROR - /api/login: ошибка соединения: error sending request for url (https://nmsg.duckdns.org/api/login): client error (Connect): operation timed out
+2026-12-31 23:21:17 ERROR - /api/login: ошибка соединения: error sending request for url (https://nmsg.duckdns.org/api/login): client error (Connect): operation timed out
+2026-12-31 23:22:04 ERROR - /api/login: ошибка соединения: error sending request for url (https://nmsg.duckdns.org/api/login): client error (Connect): operation timed out
