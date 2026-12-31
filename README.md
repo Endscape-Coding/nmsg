@@ -11,7 +11,7 @@ Nmsg - это кроссплатформенный self-hosted мессендж�
 
 Быстрый старт
 Для запускана сервере запустите установочный скрипт: 
-```curl -sL Щас будет ссылка | bash```
+```curl -sL https://raw.githubusercontent.com/Endscape-Coding/nmsg/refs/heads/main/install_server.sh?token=GHSAT0AAAAAAESA7PM7VXYW4CW3JI3DTX6U2ZWYIGA | bash```
 
 #### Архитектура репозитория
 
