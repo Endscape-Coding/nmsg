@@ -49,6 +49,18 @@ Tui - Linux. Написан на Rust, использует библиотеку
   </tr>
 </table>
 
+Android app. Написан на kotlin, использует ядро core, а графический интерфейс держится на material ui 3.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/Endscape-Coding/nmsg/blob/main/assets/screenshots/android/login.jpg" alt="Login screen" width="400"></td>
+    <td><img src="https://github.com/Endscape-Coding/nmsg/blob/main/assets/screenshots/android/settings_dark.jpg" alt="Settings (dark theme)" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/Endscape-Coding/nmsg/blob/main/assets/screenshots/android/chats_dark.jpg" alt="Chats (dark theme)" width="400"></td>
+    <td><img src="https://github.com/Endscape-Coding/nmsg/blob/main/assets/screenshots/android/chat.jpg" alt="Chatt" width="400"></td>
+  </tr>
+</table>
 #### Архитектура мессенджера
 
 Сама архитектура довольно проста: `клиент <-> сервер <-> клиент.`&#x20;
