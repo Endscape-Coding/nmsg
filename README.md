@@ -61,6 +61,7 @@ Android app. Написан на kotlin, использует ядро core, а 
     <td><img src="https://github.com/Endscape-Coding/nmsg/blob/main/assets/screenshots/android/chat.jpg" alt="Chatt" width="400"></td>
   </tr>
 </table>
+
 #### Архитектура мессенджера
 
 Сама архитектура довольно проста: `клиент <-> сервер <-> клиент.`&#x20;
